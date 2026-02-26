@@ -1,8 +1,8 @@
 {
-  "currentVersion": "3.0.2",
+  "currentVersion": "3.0.1",
   "previousVersion": "2.1.0",
   "releaseDate": "2024-01-15",
-  "changelog": "• Notifications Firebase en arrière-plan\n• Badges d'icône d'application\n• Synchronisation périodique\n• Cache optimisé",
+  "changelog": "• mise a jour du formulaire  de connexion ",
   "mandatory": false,
   "updateUrl": "./",
   "features": [
